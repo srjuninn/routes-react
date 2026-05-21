@@ -1,0 +1,120 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  nav {
+    ul {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+
+      li {
+        a {
+          color: #121212;
+          font-family: Inter;
+          font-size: 40px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+
+        // hover no li, sem mexer no a
+        &:hover {
+          transform: scale(1.05);
+          transition: transform 0.3s ease;
+        }
+      }
+    }
+  }
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  width: 100%;
+  height: 100%;
+
+  .mainContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+    width: 556px;
+
+    h1 {
+      color: #263238;
+      text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+      font-family: Montserrat;
+      font-size: 64px;
+      font-style: normal;
+      font-weight: 800;
+      line-height: normal;
+
+      span {
+        color: #FF6348;
+        font-family: Montserrat;
+        font-size: 64px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+    }
+
+    .buttonWrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+
+      .arrowBack {
+        display: flex;
+        padding: 15px;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100px;
+        background: #263E4B;
+        cursor: pointer;
+
+        &:hover {
+          background: #1b2d38;
+          transition: background 0.3s ease;
+        }
+      }
+
+      .backButton {
+        display: flex;
+        padding: 20px 40px;
+        justify-content: center;
+        align-items: center;
+        border-radius: 60px;
+        background: #263E4B;
+        cursor: pointer;
+
+        a {
+          color: rgba(249, 249, 249, 0.95);
+          font-family: Inter;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+        }
+
+        &:hover {
+          background: #1b2d38;
+          transition: background 0.3s ease;
+        }
+      }
+    }
+  }
+
+  aside {
+    img {
+      width: 580px;
+    }
+  }
+}
